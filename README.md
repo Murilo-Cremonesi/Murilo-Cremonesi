@@ -14,7 +14,7 @@
   </a>
   <a href="mailto:murilo.cremonesi@proton.me" style="text-decoration: none;">
     <img
-      alt="Gmail"
+      alt="Email"
       title="Send me an email"
       src="https://custom-icon-badges.demolab.com/badge/-Gmail-282A36?style=for-the-badge&logo=gmail&logoColor=white&labelColor=3380D8"
       style="height: 23px;"
